@@ -2655,21 +2655,6 @@
     "source_app": "projets"
   },
   {
-    "id": "P0009",
-    "type": "projet",
-    "titre": "Projet Ciblé n°8 : Plateforme OneWater Data",
-    "description": "Projet du PEPR OneWater visant à prioriser les actions pour améliorer le partage et la réutilisation des données sur l'eau.",
-    "date_debut": "",
-    "date_fin": "",
-    "lieu": "",
-    "lien": "https://www.onewater.fr/fr",
-    "date_ajout": "2026-10-26",
-    "source_message_id": "",
-    "zotero_key": "ACKC3IG2",
-    "date_modif": "2026-10-26",
-    "source_app": "projets"
-  },
-  {
     "id": "P0010",
     "type": "projet",
     "titre": "Projet Ciblé n°8 : Plateforme OneWater Data",

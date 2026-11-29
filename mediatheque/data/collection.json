@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T15:07:23Z",
+  "generated_at": "2026-11-29T16:07:23Z",
   "collection_id": "MCKNJI9M",
-  "count": 119,
+  "count": 123,
   "items": [
     {
       "key": "Q35DITPV",
@@ -1389,6 +1389,83 @@
       "date_modif": "2026-10-09"
     },
     {
+      "key": "GICK6C54",
+      "title": "L’ÉTAT DES EAUX DES BASSINS RHÔNE-MÉDITERRANÉE ET DE CORSE",
+      "authors": [],
+      "year": "2026",
+      "type": "Rapport",
+      "abstract": "",
+      "tags": [
+        "Etudes & Rapports"
+      ],
+      "doi": null,
+      "url": "https://www.eaurmc.fr/upload/docs/application/pdf/2024-11/rapportetatdeseaux-situation2024-web.pdf",
+      "dateAdded": "2026-11-29",
+      "date_modif": "2026-11-29"
+    },
+    {
+      "key": "HQ77RJHB",
+      "title": "Etat_des_eaux_Situation2023",
+      "authors": [],
+      "year": "2026",
+      "type": "Page web",
+      "abstract": "",
+      "tags": [
+        "Etudes & Rapports"
+      ],
+      "doi": null,
+      "url": "https://qualite-eau.eaurmc.fr/rapports/",
+      "dateAdded": "2026-11-29",
+      "date_modif": "2026-11-29"
+    },
+    {
+      "key": "J26XAL6L",
+      "title": "Etat_des_eaux_Situation2025",
+      "authors": [],
+      "year": "2026",
+      "type": "Page web",
+      "abstract": "Ce document dresse l'état des eaux superficielles et souterraines des bassins Rhône-Méditerranée et de Corse, tel qu'il peut être constaté pour l'année 2025 au travers des résultats recueillis dans le cadre du programme de surveillance en application de la Directive Cadre sur l'Eau (DCE). Cependant, et conformément aux textes en vigueur, les états calculés avec ces données sont nommés différemment :\n\n    Cours d'eau : Etat 2025 évalué avec les données acquises en 2022, 2023 et 2024\n\n    Plans d'eau : Etat 2025 évalué avec les données acquises en 2024\n\n    Eaux souterraines : Etat 2024 évalué avec les données acquises en 2019, 2020, 2021, 2022, 2023 et 2024.\n\n    Eaux côtières et de transition : Etat 2026 évalué avec les données acquises en 2023, 2024 et 2025.",
+      "tags": [
+        "Etudes & Rapports"
+      ],
+      "doi": null,
+      "url": "https://qualite-eau.eaurmc.fr/rapports/qualite-eau/index.html",
+      "dateAdded": "2026-11-29",
+      "date_modif": "2026-11-29"
+    },
+    {
+      "key": "JREW4NGG",
+      "title": "La gestion quantitative de l'eau",
+      "authors": [],
+      "year": "2025",
+      "type": "Rapport",
+      "abstract": "Document de cadrage sur la gestion quantitative de l'eau en France. Les grands chiffres annuels : 510 milliards de m3 de précipitations (900 mm de pluie par an en moyenne), dont 210 milliards (40 %) de « pluies efficaces », celles qui alimentent vraiment les nappes et les rivières ; 32,8 milliards de m3 prélevés, dont 80 % en eau de surface et plus de 50 % pour refroidir les centrales électriques ; 4,1 milliards de m3 consommés, dont 60 % en été, surtout pour l'agriculture. La France ne stocke que 7,5 % de ce flux annuel, contre presque 50 % en Espagne.\n\nUn rapport du Sénat (novembre 2022) cité en ouverture juge impossible d'atteindre en 2027 les objectifs de bon état des masses d'eau au sens de la directive-cadre sur l'eau (DCE), la grande loi européenne de l'eau. L'agriculture prélève 9 % de l'eau (environ 3 milliards de m3 par an) mais en consomme plus de la moitié l'été : environ 18 % des exploitations sont irriguées, et le maïs grain occupe 33 % des surfaces irriguées. À pratiques inchangées, le seul changement climatique pourrait faire bondir la demande d'irrigation de 161 % à l'horizon 2050 selon France Stratégie, voire de 300 % selon l'INRAE (l'institut national de recherche pour l'agriculture, l'alimentation et l'environnement).\n\nLe « Plan eau » (mars 2023) vise une baisse de 10 % des prélèvements d'ici 2030. L'eau est juridiquement le « patrimoine commun de la Nation » ; les prélèvements sont encadrés (autorisations, seuils, débits réservés) et les stratégies passent par la sobriété — les fuites des réseaux perdent 1 milliard de m3 par an, soit 20 % de l'eau distribuée —, l'efficience et de nouvelles ressources.",
+      "tags": [
+        "Etudes & Rapports"
+      ],
+      "doi": null,
+      "url": "https://agriculture.gouv.fr/telecharger/136452",
+      "dateAdded": "2026-10-08",
+      "date_modif": "2026-11-29"
+    },
+    {
+      "key": "JVI56VBP",
+      "title": "Retour d’expérience sur la gestion de l’eau lors de la sécheresse 2022",
+      "authors": [
+        "Nathalie Bertrand, Patricia Blanc, Céline Debrieu-Levrat, IGEDD ; Pascale Cazin, CGAAER ; Virginie Kles, Sophie Plante,"
+      ],
+      "year": "2026",
+      "type": "Rapport",
+      "abstract": "La sécheresse qu’a connue l’Europe et particulièrement la France en 2022 est probablement la plus sévère depuis au moins un demi-siècle, conjuguant déficit de précipitations et températures records. Elle fait suite à plusieurs années de sécheresses récurrentes depuis 2018, à la seule exception de l’année 2021.\nPourtant, ce phénomène aujourd’hui considéré comme extrême pourrait n’être qu’un épisode moyen d’ici la fin du XXIe siècle. Il est donc nécessaire d’en tirer tous les enseignements en termes de gestion de crise mais aussi d’évolutions plus structurelles de nos usages de l’eau, pour mieux nous préparer aux épisodes à venir. Le présent rapport dresse, pour la première fois dans un cadre interministériel, un retour d’expérience partagé de la gestion de l’eau lors de cet épisode de sécheresse.\n\nLe premier constat est celui de la persistance de vulnérabilités dans notre système de production et de distribution d’eau potable face au changement climatique : plus d’un millier de communes ont dû mettre en place, durant l’été 2022, des mesures de gestion exceptionnelles pour approvisionner leurs habitants. Certaines filières agricoles ont connu des baisses importantes de rendements, de 10 à 30 %, mais c’est surtout la situation des prairies qui marquera l’année 2022 ; la production cumulée a été inférieure de 33 % à la moyenne des vingt dernières années.\nLa production d’électricité d’origine hydraulique a été, selon RTE, inférieure de 20% par rapport à la moyenne 2014-2019. Certains territoires qui pensaient disposer de ressources durables et sécurisées, notamment en aval de secteurs de montagne, se sont trouvés pour la première fois confrontés à la sécheresse.\n\nLa mission formule des recommandations pour améliorer l’anticipation et la gestion pluriannuelle de ces épisodes de sécheresse, connaître en temps réel les impacts et les réduire, et enfin objectiver les enjeux de partage et prévenir les conflits d’usages de l’eau. Parallèlement aux dispositifs de gestion de crise, seules des politiques de transformation de nos usages de l’eau dans la durée permettront d’éviter les ruptures brutales.",
+      "tags": [
+        "Etudes & Rapports"
+      ],
+      "doi": null,
+      "url": "https://www.igedd.developpement-durable.gouv.fr/retour-d-experience-sur-la-gestion-de-l-eau-lors-a3735.html",
+      "dateAdded": "2026-11-29",
+      "date_modif": "2026-11-29"
+    },
+    {
       "key": "IVI5HDDZ",
       "title": "À la rencontre des rivières : imaginaires croisés du Drac et de l'Isère chez des acteurs urbains de Grenoble et de la métropole grenobloise",
       "authors": [
@@ -1402,21 +1479,6 @@
       ],
       "doi": null,
       "url": "https://drive.google.com/file/d/1xpEGPadT4-0pL0091nqqhVGBbY4fxATq/view",
-      "dateAdded": "2026-10-08",
-      "date_modif": "2026-10-10"
-    },
-    {
-      "key": "JREW4NGG",
-      "title": "La gestion quantitative de l'eau",
-      "authors": [],
-      "year": "2025",
-      "type": "Rapport",
-      "abstract": "Document de cadrage sur la gestion quantitative de l'eau en France. Les grands chiffres annuels : 510 milliards de m3 de précipitations (900 mm de pluie par an en moyenne), dont 210 milliards (40 %) de « pluies efficaces », celles qui alimentent vraiment les nappes et les rivières ; 32,8 milliards de m3 prélevés, dont 80 % en eau de surface et plus de 50 % pour refroidir les centrales électriques ; 4,1 milliards de m3 consommés, dont 60 % en été, surtout pour l'agriculture. La France ne stocke que 7,5 % de ce flux annuel, contre presque 50 % en Espagne.\n\nUn rapport du Sénat (novembre 2022) cité en ouverture juge impossible d'atteindre en 2027 les objectifs de bon état des masses d'eau au sens de la directive-cadre sur l'eau (DCE), la grande loi européenne de l'eau. L'agriculture prélève 9 % de l'eau (environ 3 milliards de m3 par an) mais en consomme plus de la moitié l'été : environ 18 % des exploitations sont irriguées, et le maïs grain occupe 33 % des surfaces irriguées. À pratiques inchangées, le seul changement climatique pourrait faire bondir la demande d'irrigation de 161 % à l'horizon 2050 selon France Stratégie, voire de 300 % selon l'INRAE (l'institut national de recherche pour l'agriculture, l'alimentation et l'environnement).\n\nLe « Plan eau » (mars 2023) vise une baisse de 10 % des prélèvements d'ici 2030. L'eau est juridiquement le « patrimoine commun de la Nation » ; les prélèvements sont encadrés (autorisations, seuils, débits réservés) et les stratégies passent par la sobriété — les fuites des réseaux perdent 1 milliard de m3 par an, soit 20 % de l'eau distribuée —, l'efficience et de nouvelles ressources.",
-      "tags": [
-        "Etudes & Rapports"
-      ],
-      "doi": null,
-      "url": "https://drive.google.com/file/d/1TWhRf6qJ8roEJqO5Ml14y9D615NYgpgg/view",
       "dateAdded": "2026-10-08",
       "date_modif": "2026-10-10"
     },
